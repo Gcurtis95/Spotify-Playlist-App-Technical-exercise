@@ -1,0 +1,36 @@
+.playlist{
+
+    min-height: 600px;
+    background-color: black;
+    width: 600px;
+    color:antiquewhite;
+    text-align: left;
+}
+.playlist h2 {
+    margin-top: 20px;
+    font-size: 60px;
+}
+
+.playlist input{
+    height: 50px;
+    width: 100%;
+    font-size: 48px;
+    background-color: black;
+    color:antiquewhite;
+    border: none;
+}
+.savebutton{
+    height: 50px;
+    width: 100px;
+    margin: 10px 0;
+}
+
+.playlist form{
+    margin: 20px 5px;
+
+}
+
+.error{
+    color: red;
+    margin: 20px 5px;
+}

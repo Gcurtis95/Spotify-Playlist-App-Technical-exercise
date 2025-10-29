@@ -1,0 +1,40 @@
+.signinbutton{
+    height: 100px;
+    width: 200px;
+    margin: 0 10px;
+    background-color: black;
+    color: antiquewhite;
+    border: none;
+    font-size: 40px;
+}
+
+.signinbutton:hover{
+    background-color: rgba(0, 0, 0, 0.499);
+
+}
+
+.signinbutton:active{
+    background-color: rgba(0, 0, 0, 0.11);
+
+}
+
+.signoutbutton{
+    height: 50px;
+    width: 200px;
+    margin: 10px 10px;
+    background-color: black;
+    color: antiquewhite;
+    border: none;
+    font-size: 40px;
+
+}
+
+.signoutbutton:hover{
+    background-color: rgba(0, 0, 0, 0.499);
+
+}
+
+.signoutbutton:active{
+    background-color: rgba(0, 0, 0, 0.11);
+
+}

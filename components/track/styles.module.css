@@ -1,0 +1,18 @@
+.track{
+    border-bottom: 1px solid white;
+
+}
+.track p{
+    margin-left: 5px
+}
+
+.track h3{
+    margin-left: 5px
+    
+}
+
+.track button{
+    height: 20px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+}

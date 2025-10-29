@@ -1,0 +1,27 @@
+.searchBar {
+  display: flex;
+  justify-content: center;
+  height: 100px;
+  align-items: center;
+}
+
+.searchresults {
+  display: flex;
+  justify-content: space-around;
+}
+
+.searchBar input {
+  height: 50px;
+  width: 400px;
+  font-size: 40px;
+  background-color: black;
+  color: antiquewhite;
+  border: 1px solid white;
+}
+.searchButton {
+  height: 50px;
+  width: 100px;
+  margin: 0 10px;
+  background-color: black;
+  color: antiquewhite;
+}

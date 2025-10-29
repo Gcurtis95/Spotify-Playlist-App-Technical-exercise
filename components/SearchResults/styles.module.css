@@ -1,0 +1,13 @@
+
+.Results{
+    min-height: 900px;
+    background-color: black;
+    width: 600px;
+    color:antiquewhite;
+    text-align: left;
+}
+.Results h2 {
+    margin-top: 20px;
+    font-size: 60px;
+
+}
